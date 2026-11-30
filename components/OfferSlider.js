@@ -6,27 +6,18 @@ import { WA_ASESORIA } from "./constants";
 
 const INTERVALO = 6500;
 
-// Ofertas vigentes (nov-2026). Fuente: agencia/comercial/proforma/oferta-vigente.md.
-// 5-nov-2026 (Daniel: 8 piezas, 5 posts estáticos). Web de regalo en los dos planes (130 y 160) hasta el vie 27-nov.
+// Ofertas vigentes (dic-2026). Fuente: agencia/comercial/proforma/oferta-vigente.md.
+// 30-nov-2026 (Daniel): sin web de regalo (la de noviembre venció el vie 27-nov). Básico de cliente nuevo:
+// 2 posts estáticos + 1 carrusel + 2 videos (≤45 s) + 2 posts de regalo el primer mes.
 // Ojo: este carrusel hoy no se usa en ninguna página.
 const SLIDES = [
-  {
-    id: "promo-noviembre",
-    kicker: "Promoción de noviembre",
-    titulo: "Tu página web va de regalo.",
-    texto:
-      "Contrata tu Plan Básico, con tu material o con grabación, y te entregamos una página para tu negocio, lista para recibir clientes por WhatsApp. Valor regular $120.",
-    detalle: "Válida para quienes firman hasta el viernes 27 de noviembre de 2026 · se entrega después del primer pago completo.",
-    precio: { valor: "Gratis", nota: "tu página web (valor regular $120) con el plan de $130 o el de $160" },
-    secundario: { href: "/planes", label: "Ver los planes" },
-  },
   {
     id: "plan-basico",
     kicker: "Plan Básico · Facebook e Instagram",
     titulo: "Estrategia, contenido y campañas desde $130 al mes.",
     texto:
-      "Asesoría con nuestra estratega, 5 posts estáticos, 2 reels, 1 carrusel y 2 campañas en Meta Ads que llevan a tu WhatsApp. Con reporte mensual.",
-    detalle: "$130/mes con tu material · $160/mes con 1 hora de grabación en tu negocio. La pauta se paga aparte, directo a Meta.",
+      "Asesoría estratégica, 2 posts estáticos, 1 carrusel, 2 videos cortos y 2 campañas en Meta Ads que llevan a su WhatsApp. Cliente nuevo: 2 posts de regalo el primer mes.",
+    detalle: "$130/mes con su material · $160/mes con 1 hora de grabación en su negocio. Sin IVA, mes a mes, sin permanencia. La pauta se paga aparte, directo a Meta.",
     precio: { valor: "$130", nota: "al mes, con tu material" },
     secundario: { href: "/planes", label: "Ver qué incluye" },
   },
