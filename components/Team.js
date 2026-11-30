@@ -1,4 +1,6 @@
 import Reveal from "./Reveal";
+// 30-nov-2026 (Daniel): el equipo es Daniel, Pame y Joel. Maura (desde el 19-nov) y Mario ya no están;
+//   sus fotos quedan en public/img pero no se muestran.
 // 29-oct-2026: foto de Mario.
 // 28-oct-2026: Vanessa sale; entran Pame (administración y cobranzas) y Mario (sin foto todavía: sale su inicial).
 // 24-oct-2026: Martina sale del equipo.
@@ -8,33 +10,21 @@ import Reveal from "./Reveal";
 const team = [
   {
     name: "Daniel Guamán",
-    role: "CEO · Especialista en publicidad digital",
-    body: "Maneja los anuncios y la asesoría comercial. Es la cara del proyecto y quien te entrega las cuentas.",
+    role: "CEO · Ventas y campañas",
+    body: "Maneja los anuncios y la asesoría comercial. Es la cara del proyecto y quien le rinde cuentas de los resultados.",
     img: "/img/equipo-daniel-circulo.webp",
   },
   {
-    name: "Maura",
-    role: "Coordinadora de Marketing · Ejecutiva de cuentas",
-    body: "Acompaña tu cuenta en el día a día, coordina al equipo y revisa cada pieza y cada campaña antes de que llegue a ti.",
-    img: "/img/equipo-maura-circulo.webp",
-  },
-  {
     name: "Pame",
-    role: "Administración y cobranzas",
-    body: "Lleva los contratos, las facturas y los pagos, para que todo lo acordado quede por escrito.",
+    role: "Encargada de atención y cuentas de clientes",
+    body: "Acompaña su cuenta en el día a día: le atiende, coordina las entregas y la publicación, y deja por escrito todo lo acordado.",
     img: "/img/equipo-pame-circulo.webp",
   },
   {
     name: "Joel",
-    role: "Filmmaker",
-    body: "Va a tu negocio a grabar con cámara, luz y micrófono, y edita los videos.",
+    role: "Diseño, videos y contenido",
+    body: "Diseña las piezas de su marca, va a su negocio a grabar con cámara, luz y micrófono, y edita los videos.",
     img: "/img/equipo-joel-circulo.webp",
-  },
-  {
-    name: "Mario",
-    role: "Creativo audiovisual",
-    body: "Diseña las piezas de cada cliente, graba en tu negocio y edita los videos junto con Joel.",
-    img: "/img/equipo-mario-circulo.webp",
   },
 ];
 
@@ -49,7 +39,7 @@ export default function Team() {
           Personas reales detrás de cada resultado.
         </h2>
       </Reveal>
-      <div className="grid sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-10">
+      <div className="grid sm:grid-cols-2 md:grid-cols-3 gap-10">
         {team.map((t, i) => (
           <Reveal key={t.name} delay={i * 120}>
             <div>

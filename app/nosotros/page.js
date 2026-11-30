@@ -1,7 +1,7 @@
 import Shell from "@/components/Shell";
 import PageHero from "@/components/PageHero";
 import WhyUs from "@/components/WhyUs";
-import Team from "@/components/Team";
+// import Team from "@/components/Team"; // oculto por decisión de Daniel (30-nov-2026); se retoma más adelante
 import ClientsStrip from "@/components/ClientsStrip";
 import FinalCTA from "@/components/FinalCTA";
 import { pageMeta } from "@/lib/seo";
@@ -20,7 +20,7 @@ export default function NosotrosPage() {
         <p>Somos una agencia de Quito que acompaña a negocios reales con campañas, datos y contenido hecho por personas.</p>
       </PageHero>
       <WhyUs />
-      <Team />
+      {/* <Team /> oculto 30-nov-2026 */}
       <ClientsStrip />
       <FinalCTA />
     </Shell>

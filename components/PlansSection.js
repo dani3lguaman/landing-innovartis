@@ -15,19 +15,20 @@ const PLANS = [
     price: { sin: 130, con: 160 },
     focus: "El punto de partida para una presencia sólida.",
     features: [
-      "Asesoría con nuestra estratega: reunión + análisis de mercado + brief",
-      "5 posts estáticos + 2 videos cortos (reels) + 1 carrusel: 8 piezas al mes",
+      "Asesoría estratégica: reunión + análisis de mercado + brief",
+      "2 posts estáticos + 1 carrusel + 2 videos cortos (hasta 45 s) al mes",
       "2 campañas activas en Meta Ads, directo a tu WhatsApp",
       "Facebook e Instagram",
       "Copys de venta y reporte mensual",
+      "Sin IVA · mes a mes, sin permanencia",
     ],
     // Lo que cambia según haya o no grabación:
     sinGrabacion: "Tú nos envías el material y nosotros lo editamos",
     conGrabacion: "1 hora de grabación en tu negocio — luz, micrófono y movilización incluidos",
-    // 5-nov-2026 (Daniel: 8 piezas, 5 posts estáticos). Promo de noviembre: web de regalo en los DOS planes
-    // (130 y 160), firmando hasta el vie 27-nov; en el de 160 web y catálogo digital son lo mismo (no se suman).
-    // Se apaga sola el 28-nov. (Octubre era solo con grabación; ya no.)
-    promo: { until: "2026-11-27", text: "Noviembre: tu página web de regalo, firmando hasta el 27 de noviembre" },
+    // 30-nov-2026 (Daniel, oferta de diciembre, variante B): sin web de regalo. Cliente nuevo (desde el 24-nov):
+    // 2 posts estáticos + 1 carrusel + 2 videos (≤45 s) + 2 posts de regalo solo el primer mes.
+    // Fuente: agencia/comercial/proforma/oferta-diciembre-BORRADOR.md. No lleva fecha: se muestra siempre.
+    regalo: "Cliente nuevo: 2 posts de regalo el primer mes",
     highlight: false,
   },
   {
@@ -242,9 +243,9 @@ export default function PlansSection() {
         <span className="display-num text-navy text-[38px]">${priceOf(p)}</span>
         <span className="text-[13px] text-ink-soft">/mes</span>
       </p>
-      {p.promo && new Date() <= new Date(`${p.promo.until}T23:59:59-05:00`) && (
+      {p.regalo && (
         <p className="mb-4 text-[12.5px] font-semibold text-accent-deep border border-accent/50 bg-accent/10 px-3 py-2">
-          {p.promo.text}
+          {p.regalo}
         </p>
       )}
       <p className="text-[13.5px] leading-[1.65] text-ink-soft mb-5">{p.focus}</p>

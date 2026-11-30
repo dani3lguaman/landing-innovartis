@@ -114,9 +114,9 @@ export default function PostPaginaWebQuito() {
         vemos la web como una pieza más de la estrategia, no como un fin.
       </p>
       <p>
-        Este mes, además, tenemos una promoción: si contratas tu Plan Básico, con tu material o con
-        grabación, hasta el viernes 27 de noviembre de 2026, tu página web va de regalo (valor
-        regular $120). Se entrega después del primer pago completo. Mira los{" "}
+        Si además quieres que llegue gente a tu página, el Plan Básico de redes y campañas cuesta
+        $130 al mes con tu material o $160 con 1 hora de grabación, y a los clientes nuevos les
+        damos 2 posts de regalo el primer mes. La página web se cotiza aparte. Mira los{" "}
         <Link href="/planes">planes y condiciones</Link>.
       </p>
 

@@ -10,7 +10,7 @@ const services = [
     name: "Estrategia y asesoría comercial",
     benefit: "Saber qué decir, a quién y por qué, antes de gastar un dólar.",
     incluye: [
-      "Reunión con nuestra estratega",
+      "Reunión de asesoría estratégica",
       "Análisis de tu mercado y tu competencia",
       "Brief que tú apruebas antes de producir",
       "Acompañamiento comercial para que cierres mejor",

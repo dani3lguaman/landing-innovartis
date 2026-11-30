@@ -99,10 +99,11 @@ export default function PostPublicidadFacebook() {
         nuestro caso, el{" "}
         <Link href="/planes">Plan Básico</Link> cuesta <strong>$130 al mes</strong> si tú nos
         envías el material, o <strong>$160 al mes</strong> si vamos a tu negocio a grabar una hora
-        con cámara, luz y micrófono. Incluye una asesoría con nuestra estratega (reunión, análisis
-        de tu mercado y un brief que tú apruebas), 5 posts estáticos, 2 videos cortos, 1 carrusel,
+        con cámara, luz y micrófono. Incluye una asesoría estratégica (reunión, análisis
+        de tu mercado y un brief que tú apruebas), 2 posts estáticos, 1 carrusel, 2 videos cortos,
         2 campañas en Meta Ads que llevan a tu WhatsApp, Facebook e Instagram, textos de venta y un
-        reporte mensual. La pauta va aparte, directo a Meta.
+        reporte mensual; si eres cliente nuevo, el primer mes van 2 posts de regalo. Sin IVA y mes
+        a mes, sin permanencia. La pauta va aparte, directo a Meta.
       </p>
 
       <h2>Cómo saber si tu dinero está rindiendo</h2>
