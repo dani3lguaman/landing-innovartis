@@ -9,6 +9,8 @@ import { useEffect } from "react";
 
 const GOOGLE_TAG = "GTM-NPWN7XDG";
 const META_PIXEL = "2450353552041550";
+// GA4 «InnovArtis web» = G-8C0C47B3M4: se carga desde la misma etiqueta GTM-NPWN7XDG (destino agregado en Google).
+const ADS_CONVERSION = "AW-18597640647/UAm0CJOh-sIdEMfzhaRF";
 
 export default function Tracking() {
   useEffect(() => {
@@ -23,6 +25,8 @@ export default function Tracking() {
       const pagina = window.location.pathname;
       try {
         window.gtag?.("event", evento, { link_url: href.split("?")[0], page_path: pagina });
+        // Conversión de Google Ads «Clic WhatsApp web» (categoría Contacto, recuento «Una»).
+        window.gtag?.("event", "conversion", { send_to: ADS_CONVERSION });
       } catch {}
       try {
         window.fbq?.("track", "Contact", { content_name: evento, page: pagina });
