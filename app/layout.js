@@ -1,5 +1,6 @@
 import { Montserrat } from "next/font/google";
 import "./globals.css";
+import Tracking from "@/components/Tracking";
 import { SITE_URL, SOCIALS, WA_TEL_INTL } from "@/components/constants";
 
 // Montserrat: tipografía del manual de marca (30-ago-2026) y de la web de AQUABEC v2.
@@ -118,6 +119,7 @@ export default function RootLayout({ children }) {
       </head>
       <body className={`${montserrat.variable} antialiased`}>
         {children}
+        <Tracking />
       </body>
     </html>
   );
