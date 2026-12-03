@@ -192,6 +192,8 @@ export default function Cases() {
               { img: "home-play-nov", t: "Home Play · electrodomésticos a crédito", n: "894 conversaciones", c: "$0,31 c/u", d: "Del 2 de noviembre al 1 de diciembre; cerró el mes en su pico." },
               { img: "creditos-express-nov", t: "Créditos Express · celulares a crédito", n: "417 conversaciones", c: "$0,08 c/u", d: "En 11 días desde que arrancó la campaña, con picos de 60 al día." },
               { img: "inyecpro-nov", t: "InyecPro · fábrica de plásticos", n: "304 conversaciones", c: "$0,34 c/u", d: "Unos 10 clientes al día escribiendo durante todo el mes." },
+              { img: "pachy-nov", t: "Pachy / DeepClean · limpieza profunda", n: "433 conversaciones", c: "$0,40 c/u", d: "En 20 días pasó de 5 a 41 chats diarios y cerró el mes al alza." },
+              { img: "maderas-nov", t: "Maderas Alemanas · piso flotante", n: "48 conversaciones", c: "de 1 a 11 chats al día", d: "Campaña nueva: en su primera semana completa multiplicó los mensajes diarios." },
               { img: "auto-spa-nov", t: "Auto Spa · lavado de autos", n: "224 conversaciones", c: "$0,27 c/u", d: "Estable todo el mes y cerró en su máximo." },
             ].map((x) => (
               <figure key={x.img} className="plate border border-line bg-white m-0 flex flex-col">
