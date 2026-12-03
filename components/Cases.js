@@ -183,6 +183,30 @@ export default function Cases() {
         </div>
       </Reveal>
 
+      {/* Noviembre 2026: más resultados reales (capturas del 2-dic, importe tapado). */}
+      <Reveal>
+        <div className="mt-8">
+          <p className="kicker mb-4">Más resultados de noviembre 2026 · capturas reales del Administrador de anuncios</p>
+          <div className="grid md:grid-cols-2 gap-6">
+            {[
+              { img: "home-play-nov", t: "Home Play · electrodomésticos a crédito", n: "894 conversaciones", c: "$0,31 c/u", d: "Del 2 de noviembre al 1 de diciembre; cerró el mes en su pico." },
+              { img: "creditos-express-nov", t: "Créditos Express · celulares a crédito", n: "417 conversaciones", c: "$0,08 c/u", d: "En 11 días desde que arrancó la campaña, con picos de 60 al día." },
+              { img: "inyecpro-nov", t: "InyecPro · fábrica de plásticos", n: "304 conversaciones", c: "$0,34 c/u", d: "Unos 10 clientes al día escribiendo durante todo el mes." },
+              { img: "auto-spa-nov", t: "Auto Spa · lavado de autos", n: "224 conversaciones", c: "$0,27 c/u", d: "Estable todo el mes y cerró en su máximo." },
+            ].map((x) => (
+              <figure key={x.img} className="plate border border-line bg-white m-0 flex flex-col">
+                <img src={`/portafolio/ads/${x.img}.webp`} alt={`Captura real del Administrador de anuncios: ${x.t}, ${x.n} a ${x.c}, noviembre 2026`} />
+                <figcaption className="px-5 py-4 border-t border-line">
+                  <p className="font-heading text-navy text-[17px] leading-tight">{x.t}</p>
+                  <p className="text-accent-deep font-semibold text-[15px] mt-1">{x.n} · {x.c}</p>
+                  <p className="text-[12.5px] text-ink-soft mt-1">{x.d} Tapamos el importe gastado: es dato del cliente.</p>
+                </figcaption>
+              </figure>
+            ))}
+          </div>
+        </div>
+      </Reveal>
+
       {/* Caso real con captura del Administrador de anuncios (23-nov-2026). Importe gastado tapado: es dato del cliente. */}
       <Reveal>
         <div className="mt-8 border border-accent bg-white grid md:grid-cols-[1fr_1.1fr]">
