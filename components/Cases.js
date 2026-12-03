@@ -143,6 +143,46 @@ export default function Cases() {
         </div>
       </Reveal>
 
+      {/* Caso real: Deco Mundo noviembre (2-nov a 1-dic-2026), captura del 2-dic. Importe gastado tapado. */}
+      <Reveal>
+        <div className="mt-8 border border-accent bg-white grid md:grid-cols-[1fr_1.1fr]">
+          <div className="p-8 md:p-10 flex flex-col justify-center">
+            <p className="kicker mb-4">Caso real · Noviembre 2026 · Pisos y decoración</p>
+            <h3 className="font-heading text-navy text-[28px] leading-tight mb-4">
+              1.073 conversaciones en un mes, y la última semana creció 73 %
+            </h3>
+            <div className="flex items-baseline gap-6 mb-5">
+              <div>
+                <p className="display-num text-accent-deep text-[52px] leading-none">
+                  <Counter value={1073} />
+                </p>
+                <p className="text-[13px] text-ink-soft mt-1">conversaciones por WhatsApp</p>
+              </div>
+              <div>
+                <p className="display-num text-accent-deep text-[52px] leading-none">$0,19</p>
+                <p className="text-[13px] text-ink-soft mt-1">por conversación</p>
+              </div>
+            </div>
+            <p className="text-[15px] leading-[1.8] text-ink-soft">
+              En noviembre, <strong className="text-ink">Deco Mundo</strong> recibió{" "}
+              <strong className="text-ink">1.073 conversaciones</strong> por WhatsApp, a $0,19 cada una. Entre el 22 y el
+              24 de noviembre ajustamos la campaña. La semana siguiente, del 25 de noviembre al 1 de diciembre, pasó de 33 a{" "}
+              <strong className="text-ink">57 conversaciones diarias</strong>: un 73 % más.
+            </p>
+          </div>
+          <figure className="plate !border-0 !border-l border-line m-0 flex flex-col justify-center">
+            <img
+              src="/portafolio/ads/deco-mundo-nov.webp"
+              alt="Captura real del Administrador de anuncios: 1.073 conversaciones a $0,19 entre el 2 de noviembre y el 1 de diciembre de 2026, con el salto después del 24 de noviembre"
+            />
+            <figcaption className="px-5 py-3 text-[11.5px] leading-relaxed text-ink-soft border-t border-line">
+              Captura del Administrador de anuncios del cliente, del 2 de noviembre al 1 de diciembre de 2026. Las marcas
+              sobre el 24 de noviembre son nuestros ajustes. Tapamos el importe gastado: es dato del cliente.
+            </figcaption>
+          </figure>
+        </div>
+      </Reveal>
+
       {/* Caso real con captura del Administrador de anuncios (23-nov-2026). Importe gastado tapado: es dato del cliente. */}
       <Reveal>
         <div className="mt-8 border border-accent bg-white grid md:grid-cols-[1fr_1.1fr]">
