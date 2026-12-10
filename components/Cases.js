@@ -126,18 +126,17 @@ export default function Cases() {
             </div>
             <p className="text-[15px] leading-[1.8] text-ink-soft">
               <strong className="text-ink">Créditos Express</strong> vende celulares a crédito en Guamaní, al sur de Quito.
-              Con un reel y una campaña directa a su WhatsApp, del 21 al 25 de noviembre llegaron{" "}
-              <strong className="text-ink">180 conversaciones</strong>, a $0,07 cada una.
+              Con un reel y una campaña directa a su WhatsApp, en su primer mes (10 de noviembre al 10 de diciembre) llegaron{" "}
+              <strong className="text-ink">773 conversaciones</strong>, a $0,08 cada una.
             </p>
           </div>
           <figure className="plate !border-0 !border-l border-line m-0 flex flex-col justify-center">
             <img
-              src="/portafolio/ads/creditos-express-nov.webp"
-              alt="Captura real del Administrador de anuncios: 180 conversaciones a $0,07 entre el 21 y el 25 de noviembre de 2026"
+              src="/portafolio/ads/creditos-express-dic.webp"
+              alt="Captura real del Administrador de anuncios: 773 conversaciones entre el 10 de noviembre y el 10 de diciembre de 2026"
             />
             <figcaption className="px-5 py-3 text-[11.5px] leading-relaxed text-ink-soft border-t border-line">
-              Captura del Administrador de anuncios del cliente, del 21 al 25 de noviembre de 2026. Tapamos el importe
-              gastado: es dato del cliente.
+              Captura del Administrador de anuncios del cliente, del 10 de noviembre al 10 de diciembre de 2026.
             </figcaption>
           </figure>
         </div>
